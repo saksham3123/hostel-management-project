@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+    <script src="staff.js"></script>
+</head>
+<body onload="requireRole(['staff']); loadStaffDashboard();">
+
+    <div class="dashboard-header">
+        Staff Dashboard
+    </div>
+
+    <div class="dashboard-container">
+
+        <p>Welcome, <strong id="loggedUser"></strong></p>
+
+        <div class="card">
+            <h3>Your Assigned Hostel</h3>
+            <p id="assignedHostel">Loading...</p>
+        </div>
+
+        <div class="card">
+            <h3>Your Assigned Room / Work Area</h3>
+            <p id="assignedRoom">Loading...</p>
+            <a href="staff-rooms.html" class="btn">View Details</a>
+        </div>
+
+        <div class="card">
+            <h3>Logout</h3>
+            <a onclick="logout()" class="btn">Logout</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

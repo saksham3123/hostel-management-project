@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Staff</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="db.js"></script>
+  <script src="auth.js"></script>
+  <script src="management.js"></script>
+</head>
+<body onload="requireRole(['management']); loadStaffManagement();">
+
+  <div class="dashboard-header">Manage Staff</div>
+
+  <div class="dashboard-container">
+
+    <a href="management-dashboard.html" class="btn">⬅ Back</a>
+    <br><br>
+
+    <h2>Register New Staff</h2>
+    <div class="form-box">
+      <label>Employee ID</label>
+      <input id="sEmpId" type="text" />
+
+      <label>Name</label>
+      <input id="sName" type="text" />
+
+      <label>Phone</label>
+      <input id="sPhone" type="text" />
+
+      <label>Role</label>
+      <input id="sRole" type="text" />
+
+      <label>Assign Hostel</label>
+      <select id="sHostel" class="input-box"></select>
+
+      <label>Assign Room (Optional)</label>
+      <input id="sRoom" type="text" placeholder="101, A2 etc." />
+
+      <label>Salary</label>
+      <input id="sSalary" type="number" />
+
+      <button class="form-submit" onclick="addNewStaff()">Register Staff</button>
+    </div>
+
+    <br><br>
+
+    <h2>Existing Staff</h2>
+    <div id="staffList"></div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Available Hostels</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+    <script src="student.js"></script>
+</head>
+<body onload="requireRole(['student']); loadHostels();">
+
+    <div class="dashboard-header">
+        All Hostels
+    </div>
+
+    <div class="dashboard-container">
+
+        <a href="student-dashboard.html" class="btn">⬅ Back</a>
+        <br><br>
+
+        <div id="hostelList"></div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Hostels</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="db.js"></script>
+  <script src="auth.js"></script>
+  <script src="management.js"></script>
+</head>
+<body onload="requireRole(['management']); loadHostelManagement();">
+
+  <div class="dashboard-header">Manage Hostels</div>
+
+  <div class="dashboard-container">
+
+    <a href="management-dashboard.html" class="btn">⬅ Back</a>
+    <br><br>
+
+    <div class="card">
+      <h2>Add New Hostel</h2>
+
+      <div class="form-box">
+        <label>Name</label>
+        <input id="hName" type="text" />
+
+        <label>City</label>
+        <input id="hCity" type="text" />
+
+        <label>Address</label>
+        <input id="hAddress" type="text" />
+
+        <label>Phone</label>
+        <input id="hPhone" type="text" />
+
+        <label>Description</label>
+        <input id="hDesc" type="text" />
+
+        <button class="form-submit" onclick="addNewHostel()">Add Hostel</button>
+      </div>
+    </div>
+
+    <h2>Existing Hostels</h2>
+    <div id="hostelList"></div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff | Room Details</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+    <script src="staff.js"></script>
+</head>
+<body onload="requireRole(['staff']); loadStaffRooms();">
+
+    <div class="dashboard-header">
+        Assigned Room Details
+    </div>
+
+    <div class="dashboard-container">
+
+        <a href="staff-dashboard.html" class="btn">⬅ Back to Dashboard</a>
+        <br><br>
+
+        <h2>Your Hostel: <span id="staffHostelName"></span></h2>
+        <p>Your assigned work area and student details</p>
+
+        <div id="roomDetails" class="card"></div>
+
+    </div>
+
+</body>
+</html>

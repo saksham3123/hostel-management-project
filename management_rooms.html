@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Rooms</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="db.js"></script>
+  <script src="auth.js"></script>
+  <script src="management.js"></script>
+</head>
+<body onload="requireRole(['management']); loadRoomManagement();">
+
+  <div class="dashboard-header">Manage Rooms</div>
+
+  <div class="dashboard-container">
+
+    <a href="management-dashboard.html" class="btn">⬅ Back</a>
+    <br><br>
+
+    <h2>Select Hostel</h2>
+    <select id="selectHostel" class="input-box" onchange="displayRooms()"></select>
+
+    <br><br>
+
+    <h2>Add New Room</h2>
+    <div class="form-box">
+      <label>Room Number</label>
+      <input id="rNumber" type="text" />
+
+      <label>Capacity</label>
+      <input id="rCapacity" type="number" />
+
+      <label>Fee</label>
+      <input id="rFee" type="number" />
+
+      <label>Furniture (comma separated)</label>
+      <input id="rFurniture" type="text" />
+
+      <button class="form-submit" onclick="addNewRoom()">Add Room</button>
+    </div>
+
+    <br><br>
+
+    <h2>Existing Rooms</h2>
+    <div id="roomList"></div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hostel Management | Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <h2 class="title">Hostel Management System</h2>
+        <p class="subtitle">Select your role to continue</p>
+
+        <form class="login-form" id="loginForm">
+
+            <label class="label">Choose Role</label>
+            <select id="role" class="input-box">
+                <option value="student">Student</option>
+                <option value="staff">Staff</option>
+                <option value="management">Management</option>
+            </select>
+
+            <label class="label">Username</label>
+            <input type="text" id="username" class="input-box" placeholder="Enter username" required />
+
+            <label class="label">Password</label>
+            <input type="password" id="password" class="input-box" placeholder="Enter password" required />
+
+            <button type="submit" class="btn-login">Login</button>
+        </form>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
+
+

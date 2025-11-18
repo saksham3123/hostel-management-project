@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+</head>
+<body onload="requireRole(['student'])">
+
+    <div class="dashboard-header">
+        Student Dashboard
+    </div>
+
+    <div class="dashboard-container">
+
+        <p>Welcome, <strong id="loggedUser"></strong></p>
+
+        <div class="card">
+            <h3>Hostels</h3>
+            <p>View all hostels and check room availability.</p>
+            <a href="student-hostels.html" class="btn">View Hostels</a>
+        </div>
+
+        <div class="card">
+            <h3>Book a Room</h3>
+            <p>Choose a hostel and book your preferred room.</p>
+            <a href="student-booking.html" class="btn">Book Now</a>
+        </div>
+
+        <div class="card">
+            <h3>Logout</h3>
+            <a onclick="logout()" class="btn">Logout</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

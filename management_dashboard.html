@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Management Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+</head>
+<body onload="requireRole(['management'])">
+
+    <div class="dashboard-header">
+        Management Dashboard
+    </div>
+
+    <div class="dashboard-container">
+
+        <p>Welcome, <strong id="loggedUser"></strong></p>
+
+        <div class="card">
+            <h3>Manage Hostels</h3>
+            <p>Add, edit, or delete hostels and view details.</p>
+            <a href="management-hostels.html" class="btn">Manage Hostels</a>
+        </div>
+
+        <div class="card">
+            <h3>Manage Rooms</h3>
+            <p>Edit room capacity, furniture, fee, and availability.</p>
+            <a href="management-rooms.html" class="btn">Manage Rooms</a>
+        </div>
+
+        <div class="card">
+            <h3>Manage Staff</h3>
+            <p>Register, edit, or remove staff members.</p>
+            <a href="management-staff.html" class="btn">Manage Staff</a>
+        </div>
+
+        <div class="card">
+            <h3>Logout</h3>
+            <a onclick="logout()" class="btn">Logout</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

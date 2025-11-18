@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Room</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="db.js"></script>
+    <script src="auth.js"></script>
+    <script src="student.js"></script>
+</head>
+<body onload="requireRole(['student']); loadBookingPage();">
+
+    <div class="dashboard-header">
+        Book a Room
+    </div>
+
+    <div class="dashboard-container">
+
+        <a href="student-hostels.html" class="btn">⬅ Back to Hostels</a>
+        <br><br>
+
+        <h2>Hostel: <span id="hostelName"></span></h2>
+        <p>Select a room to book</p>
+
+        <div id="bookingContainer"></div>
+
+    </div>
+
+</body>
+</html>
